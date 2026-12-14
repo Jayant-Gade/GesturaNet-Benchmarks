@@ -1,0 +1,19 @@
+# Strict Public-Repo IP & Asset Guardrails
+# Prevent accidental commits of model code, weights, datasets, or internal scripts
+*.py
+*.pth
+*.pt
+*.onnx
+*.tflite
+*.h5
+*.npy
+*.npz
+*.ino
+*.jpg
+*.jpeg
+*.bmp
+*.webp
+__pycache__/
+venv*/
+.env
+*.log
